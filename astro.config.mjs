@@ -4,9 +4,8 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://dennisklappe.github.io',
-  // Only use base path in production (GitHub Pages)
-  base: process.env.NODE_ENV === 'production' ? '/astro-theme-terminal' : '/',
+  // For username.github.io sites, the site is served at the root
+  site: 'https://rscipher001.github.io',
   integrations: [sitemap()],
   markdown: {
     shikiConfig: {
