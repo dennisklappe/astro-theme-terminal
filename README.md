@@ -18,8 +18,8 @@ I love both Astro and the Terminal theme by panr, so I decided to port this them
 
 ## Requirements
 
-- Astro v5.0.0 or higher
-- Node.js 18 or higher
+- Astro v6.0.0 or higher
+- Node.js 22 or higher
 
 ## Installation
 
