@@ -28,10 +28,8 @@ const isExternal = !!post.data.externalLink;
       {post.data.title}
     </a>
   </h2>
-  <div class="post-meta">
-    <time class="post-date">
-      <FormattedDate date={post.data.pubDate} />
-    </time>
+  <div class="post-meta post-date">
+    <FormattedDate date={post.data.pubDate} />
     {post.data.author && (
       <span class="post-author">{post.data.author}</span>
     )}
